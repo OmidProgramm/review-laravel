@@ -7,6 +7,6 @@ use Illuminate\Http\Request;
 class AuthController extends Controller
 {
     public function register(){
-        return "Register Page";
+        return view('register');
     }
 }
