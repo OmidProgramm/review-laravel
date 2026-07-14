@@ -7,3 +7,4 @@ Route::get('/', function () {
     return view('welcome');
 });
 Route::get("/register",[AuthController::class,"register"]);
+Route::post("/register",[AuthController::class,"store"]);

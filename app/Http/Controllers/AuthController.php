@@ -9,4 +9,7 @@ class AuthController extends Controller
     public function register(){
         return view('register');
     }
+    public function store(){
+        return "Form Submitted";
+    }
 }

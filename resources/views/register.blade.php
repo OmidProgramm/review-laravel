@@ -13,7 +13,7 @@
 
     <div class="responsive-form">
         <form action="/register" method="POST">
-
+            @csrf
             <label for="name">Name:</label>
             <input type="text" id="name" name="name" placeholder="Your name">
 
@@ -26,6 +26,5 @@
             <input type="submit" value="Register">
         </form>
     </div>
-
 </body>
 </html>
