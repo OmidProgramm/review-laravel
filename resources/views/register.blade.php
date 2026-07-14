@@ -10,15 +10,21 @@
 <body>
     
     <h1>Create Account</h1>
+    
 
     <div class="responsive-form">
+        <ul>
+            @foreach ($errors->all() as $error)
+                <li class="error">{{ $error }}</li>
+            @endforeach
+        </ul>
         <form action="/register" method="POST">
             @csrf
             <label for="name">Name:</label>
-            <input type="text" id="name" name="name" placeholder="Your name">
+            <input type="text" id="name" name="name" placeholder="Your name" value="{{old('name')}}">
 
             <label for="email">Email:</label>
-            <input type="email" id="email" name="email" placeholder="Your email">
+            <input type="email" id="email" name="email" placeholder="Your email" value="{{old('email')}}">
 
             <label>Password</label><br>
             <input type="password" name="password">
